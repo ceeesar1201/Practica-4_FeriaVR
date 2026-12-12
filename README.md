@@ -1,6 +1,7 @@
 # La Feria del Primer Paso – Práctica 4 RV
 
 **Autor:** César Oliva Torres
+
 **Versiones:** Unreal Engine 5.8 · Meta XR Plugin 1.207.0 · Meta XR Simulator v81 (portable, no incluido en el repositorio)
 
 Tutorial de unos 4 minutos para superar el **efecto novedad** de la realidad virtual. El usuario recorre seis casetas de feria y en cada una aprende una sola acción nueva (mirar, agarrar, soltar, lanzar y teletransportarse) sin leer instrucciones. Al terminar, un portal le lleva a la experiencia principal: la sala de minijuegos de la Práctica 3.
