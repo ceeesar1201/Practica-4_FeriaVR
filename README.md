@@ -2,8 +2,6 @@
 
 **Autor:** César Oliva Torres
 
-**Asignatura:** Desarrollo de Experiencias de Realidad Virtual – Grado en Diseño de Videojuegos (Universidad de Burgos)
-
 **Versiones:** Unreal Engine 5.8 · Meta XR Plugin 1.207.0 · Meta XR Simulator v81 (portable, no incluido en el repositorio)
 
 Tutorial de unos 4 minutos para superar el **efecto novedad** de la realidad virtual. El usuario recorre seis casetas de feria y en cada una aprende una sola acción nueva (mirar, agarrar, soltar, lanzar, teletransportarse y combinarlo todo) sin leer instrucciones. Al terminar, se abre un portal que lleva a la experiencia principal: la sala de minijuegos de la Práctica 3.
@@ -21,10 +19,6 @@ Tutorial de unos 4 minutos para superar el **efecto novedad** de la realidad vir
 ---
 
 ## Fase 1 – Análisis: qué debe aprender el usuario
-
-### Usuario objetivo
-
-Una persona que nunca ha usado RV, por ejemplo un familiar o alguien de otro grado. Sabe mirar, señalar y coger cosas con la mano. No sabe qué botón del mando hace cada cosa, que sus manos virtuales no son sus manos, ni que existe el teletransporte. Durante los primeros minutos mira alrededor, se mira las manos y prueba botones al azar: es el efecto novedad.
 
 ### Acciones básicas y orden
 
@@ -148,19 +142,6 @@ Las gestiona `BP_GestorTutorial` con dos temporizadores que se reinician en cada
 - Ningún movimiento de cámara que no controle el usuario.
 - Sin textos flotantes: toda la información es visual o sonora.
 - Mostradores a unos 95 cm de altura. Todo es alcanzable de pie o sentado.
-
----
-
-## Prueba con usuario
-
-| Caseta | Tiempo | Ayuda que saltó | Observación | Cambio hecho |
-| --- | --- | --- | --- | --- |
-| Globos | | | | |
-| Pelota | | | | |
-| Cesta | | | | |
-| Latas | | | | |
-| Teletransporte | | | | |
-| Campana | | | | |
 
 ---
 
